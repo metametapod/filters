@@ -24645,6 +24645,7 @@
 0.0.0.0 ams.re3r.com
 0.0.0.0 ams.ttrk.io
 0.0.0.0 ams1-ib.adnxs.com
+0.0.0.0 ams1.bids.ws
 0.0.0.0 ams3-ib.adnxs.com
 0.0.0.0 ams3-test0-ib.adnxs.com
 0.0.0.0 ams3-test1-ib.adnxs.com
@@ -30820,6 +30821,7 @@
 0.0.0.0 bids.adnium.com
 0.0.0.0 bids.concert.io
 0.0.0.0 bids.rtbanalytics.com
+0.0.0.0 bids.ws
 0.0.0.0 bidscape.it
 0.0.0.0 bidsflyer.g2afse.com
 0.0.0.0 bidshade.g2afse.com
@@ -32803,6 +32805,7 @@
 0.0.0.0 c.betrad.com
 0.0.0.0 c.bf.contentsquare.net
 0.0.0.0 c.bidderads.com
+0.0.0.0 c.bids.ws
 0.0.0.0 c.bigmir.net
 0.0.0.0 c.billypub.com
 0.0.0.0 c.blendee.com
@@ -34529,7 +34532,6 @@
 0.0.0.0 cdn.getallmedia.com
 0.0.0.0 cdn.getkoala.com
 0.0.0.0 cdn.getsmartcontent.com
-0.0.0.0 cdn.gff.network
 0.0.0.0 cdn.gfpxw.com
 0.0.0.0 cdn.gkccz.com
 0.0.0.0 cdn.glassboxcdn.com
@@ -53021,6 +53023,7 @@
 0.0.0.0 floweryoperation.com
 0.0.0.0 flowpanlive.com
 0.0.0.0 flowwiththetide.xyz
+0.0.0.0 floxis.tech
 0.0.0.0 flpwto.lohaco.jp
 0.0.0.0 flqd9r.cdn-settings.appsflyersdk.com
 0.0.0.0 flrdra.com
@@ -62567,6 +62570,7 @@
 0.0.0.0 ingestion.smartocto.com
 0.0.0.0 ingestion.webanalytics.italia.it
 0.0.0.0 ingestusipv4.quantummetric.com
+0.0.0.0 ingfree.website
 0.0.0.0 ingmarkets01.webtrekk.net
 0.0.0.0 ingnl04.webtrekk.net
 0.0.0.0 ingratetalcose.com
@@ -109214,10 +109218,12 @@
 0.0.0.0 pwsglyalsemgj.space
 0.0.0.0 pwtftm.shingaku.mynavi.jp
 0.0.0.0 px-ap-se-1.ns1p.net
+0.0.0.0 px-apac.floxis.tech
 0.0.0.0 px-eu-c-1.ns1p.net
 0.0.0.0 px-intl.ucweb.com
 0.0.0.0 px-us-e-1.ns1p.net
 0.0.0.0 px-us-e-2.ns1p.net
+0.0.0.0 px-us-e.floxis.tech
 0.0.0.0 px-us-w-2.ns1p.net
 0.0.0.0 px-ya.ladsp.com
 0.0.0.0 px.a8.net
@@ -109231,6 +109237,7 @@
 0.0.0.0 px.dmp.zaloapp.com
 0.0.0.0 px.dynamicyield.com
 0.0.0.0 px.effirst.com
+0.0.0.0 px.floxis.tech
 0.0.0.0 px.gamesrevenue.com
 0.0.0.0 px.gumgum.com
 0.0.0.0 px.ladsp.com
@@ -118233,6 +118240,7 @@
 0.0.0.0 sin.web.bid-fe.ads.aps.amazon-adsystem.com
 0.0.0.0 sin1.ipromote.com
 0.0.0.0 sin1.turn.com
+0.0.0.0 sin2.bids.ws
 0.0.0.0 sin2.ipromote.com
 0.0.0.0 sin3-cb.adnxs.com
 0.0.0.0 sin3-test0-ib.adnxs.com
@@ -134926,6 +134934,7 @@
 0.0.0.0 us-e-96.admanmedia.com
 0.0.0.0 us-e-97.admanmedia.com
 0.0.0.0 us-e-98.admanmedia.com
+0.0.0.0 us-e.floxis.tech
 0.0.0.0 us-e.visiblemeasures.com
 0.0.0.0 us-east-1-1.telemetry.insights.video.a2z.com
 0.0.0.0 us-east-1-2.telemetry.insights.video.a2z.com
@@ -138664,6 +138673,7 @@
 0.0.0.0 was.epson.com
 0.0.0.0 was.stubhub.com
 0.0.0.0 was.vodafone.nl
+0.0.0.0 was3.bids.ws
 0.0.0.0 wasangomartens.com
 0.0.0.0 wasc.homedepot.ca
 0.0.0.0 wasc.homedepot.com
@@ -140112,6 +140122,7 @@
 0.0.0.0 wmxhrsmjkndtx.site
 0.0.0.0 wmxuba.aldoshoes.com
 0.0.0.0 wmxzrccwgpenl.website
+0.0.0.0 wn-us-e.floxis.tech
 0.0.0.0 wn.pos.baidu.com
 0.0.0.0 wnbeuabtgorcd.space
 0.0.0.0 wncvwcgedgtjs.site
