@@ -26338,6 +26338,7 @@
 0.0.0.0 api.jambojar.com
 0.0.0.0 api.jcpclick.com
 0.0.0.0 api.jewishadgroup.com
+0.0.0.0 api.joingroovy.com
 0.0.0.0 api.joinmassive.com
 0.0.0.0 api.jpush.cn
 0.0.0.0 api.kaiu-marketing.com
@@ -36333,6 +36334,7 @@
 0.0.0.0 click.kataweb.it
 0.0.0.0 click.lenovo.com
 0.0.0.0 click.liftoff.io
+0.0.0.0 click.linkadx.com
 0.0.0.0 click.mainexclkdir.com
 0.0.0.0 click.mediaforge.com
 0.0.0.0 click.monetization-sdk.chartboost.com
@@ -45669,6 +45671,7 @@
 0.0.0.0 dm.hybrid.ai
 0.0.0.0 dm.isnssdk.com
 0.0.0.0 dm.pstatp.com
+0.0.0.0 dm.slim01.jp
 0.0.0.0 dm.smfl.jp
 0.0.0.0 dm.syntelli.com
 0.0.0.0 dm.toutiao.com
@@ -60883,6 +60886,7 @@
 0.0.0.0 imageproxy.us.criteo.net
 0.0.0.0 imageresizer.services.adx1.com
 0.0.0.0 images-ads.aland.com
+0.0.0.0 images-cdn.joingroovy.com
 0.0.0.0 images-dl.taboola.com
 0.0.0.0 images-dup-b.taboola.com
 0.0.0.0 images-dup-c.taboola.com
@@ -64649,6 +64653,7 @@
 0.0.0.0 join4ra.push4site.com
 0.0.0.0 joinads.me
 0.0.0.0 joincrore.push4site.com
+0.0.0.0 joingroovy.com
 0.0.0.0 joinmassive.com
 0.0.0.0 joinpropeller.com
 0.0.0.0 jojackal.com
@@ -117318,6 +117323,7 @@
 0.0.0.0 server.easycounter.com
 0.0.0.0 server.ethicalads.io
 0.0.0.0 server.exposebox.com
+0.0.0.0 server.fuse.analytics-engine.com
 0.0.0.0 server.gblcdn.com
 0.0.0.0 server.graceandstella.com
 0.0.0.0 server.iad3rs0zonea.pubnative.net
@@ -125358,6 +125364,7 @@
 0.0.0.0 stream.unibotscdn.com
 0.0.0.0 streamaccidentally.com
 0.0.0.0 streamagent.sensic.net
+0.0.0.0 streamedxxx.com
 0.0.0.0 streameye.net
 0.0.0.0 streamflash-app.com
 0.0.0.0 streamguys.deliveryengine.adswizz.com
@@ -130080,6 +130087,7 @@
 0.0.0.0 touchtown.actonservice.com
 0.0.0.0 toup.net
 0.0.0.0 tourism.cowboystatedaily.com
+0.0.0.0 tourism.visitorlando.com
 0.0.0.0 touristbaconwrath.com
 0.0.0.0 tournamentnoble.com
 0.0.0.0 tovery.net
@@ -139645,6 +139653,8 @@
 0.0.0.0 widget-api.dmm.co.jp
 0.0.0.0 widget-api.dmm.com
 0.0.0.0 widget-api.solucx.com.br
+0.0.0.0 widget-cdn.joingroovy.com
+0.0.0.0 widget-embed.joingroovy.com
 0.0.0.0 widget-ext.crxcr1.com
 0.0.0.0 widget-ext.crxcr2.com
 0.0.0.0 widget-ext.crxcra.com
