@@ -1,6 +1,6 @@
 ! Title: EasyList/uBO Cookie Notices (optimized for Firefox) [beta]
 ! Expires: 1 day (update frequency)
-! Last modified: 2026-12-09T09:01:26Z
+! Last modified: 2026-12-10T12:31:00Z
 ! License: https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/LICENSE
 ! Description: |
 !   EasyList and uBlock Origin cookie notice filters, excluding sites that have
@@ -28955,7 +28955,7 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||wnioski.mpips.gov.pl/ewnioski/js/common/privacyPolicy.js$script,~third-party
 @@||zensus2022.de/SiteGlobals/Modules/CookieBanner/*/CookieBanner.json?$~third-party,xmlhttprequest
 ! Title: uBlock filters – Cookie Notices
-! Last modified: Mon, 07 Dec 2026 13:25:52 +0000
+! Last modified: Wed, 09 Dec 2026 03:49:55 +0000
 ! Expires: 7 days
 ! Description: Filters optimized for uBlock Origin, to be used with EasyList's and/or Adguard's "Cookie Notices" list(s)
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -29069,6 +29069,8 @@ home-appliances.philips##body.modal-open:style(overflow: auto !important;)
 ! https://www.akkupojat.fi/
 akkupojat.fi###cookiesModal
 akkupojat.fi##html:style(overflow: auto !important)
+! https://github.com/AdguardTeam/AdguardFilters/issues/248917
+attakus.art##+js(set-cookie, cmplz_banner-status, dismissed)
 
 !!! Trusted scriptlets------------------------------------------------------------
 
