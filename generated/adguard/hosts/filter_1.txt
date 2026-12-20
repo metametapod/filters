@@ -20,6 +20,7 @@
 0.0.0.0 0.html-load.cc
 0.0.0.0 0.ill-fatedodd.com
 0.0.0.0 0.loader.crosswordsolver.com
+0.0.0.0 0.loader.gutefrage.net
 0.0.0.0 0.loader.the-crossword-solver.com
 0.0.0.0 0.meanwhilelest.com
 0.0.0.0 0.myikas.com
@@ -608,6 +609,7 @@
 0.0.0.0 1.html-load.cc
 0.0.0.0 1.ill-fatedodd.com
 0.0.0.0 1.loader.crosswordsolver.com
+0.0.0.0 1.loader.gutefrage.net
 0.0.0.0 1.loader.the-crossword-solver.com
 0.0.0.0 1.meanwhilelest.com
 0.0.0.0 1.quietlythough.com
@@ -3844,6 +3846,7 @@
 0.0.0.0 2.html-load.cc
 0.0.0.0 2.ill-fatedodd.com
 0.0.0.0 2.loader.crosswordsolver.com
+0.0.0.0 2.loader.gutefrage.net
 0.0.0.0 2.loader.the-crossword-solver.com
 0.0.0.0 2.meanwhilelest.com
 0.0.0.0 2.quietlythough.com
@@ -4990,6 +4993,7 @@
 0.0.0.0 3.html-load.cc
 0.0.0.0 3.ill-fatedodd.com
 0.0.0.0 3.loader.crosswordsolver.com
+0.0.0.0 3.loader.gutefrage.net
 0.0.0.0 3.loader.the-crossword-solver.com
 0.0.0.0 3.meanwhilelest.com
 0.0.0.0 3.quietlythough.com
@@ -5780,6 +5784,7 @@
 0.0.0.0 4.kavblcvs.com
 0.0.0.0 4.krookiqvocnolk.com
 0.0.0.0 4.loader.crosswordsolver.com
+0.0.0.0 4.loader.gutefrage.net
 0.0.0.0 4.loader.the-crossword-solver.com
 0.0.0.0 4.meanwhilelest.com
 0.0.0.0 4.quietlythough.com
@@ -6650,6 +6655,7 @@
 0.0.0.0 5.html-load.cc
 0.0.0.0 5.ill-fatedodd.com
 0.0.0.0 5.loader.crosswordsolver.com
+0.0.0.0 5.loader.gutefrage.net
 0.0.0.0 5.loader.the-crossword-solver.com
 0.0.0.0 5.meanwhilelest.com
 0.0.0.0 5.nakanohito.jp
@@ -7597,6 +7603,7 @@
 0.0.0.0 6.html-load.cc
 0.0.0.0 6.ill-fatedodd.com
 0.0.0.0 6.loader.crosswordsolver.com
+0.0.0.0 6.loader.gutefrage.net
 0.0.0.0 6.loader.the-crossword-solver.com
 0.0.0.0 6.meanwhilelest.com
 0.0.0.0 6.quietlythough.com
@@ -8463,6 +8470,7 @@
 0.0.0.0 7.html-load.cc
 0.0.0.0 7.ill-fatedodd.com
 0.0.0.0 7.loader.crosswordsolver.com
+0.0.0.0 7.loader.gutefrage.net
 0.0.0.0 7.loader.the-crossword-solver.com
 0.0.0.0 7.meanwhilelest.com
 0.0.0.0 7.quietlythough.com
@@ -9080,6 +9088,7 @@
 0.0.0.0 8.html-load.cc
 0.0.0.0 8.ill-fatedodd.com
 0.0.0.0 8.loader.crosswordsolver.com
+0.0.0.0 8.loader.gutefrage.net
 0.0.0.0 8.loader.the-crossword-solver.com
 0.0.0.0 8.meanwhilelest.com
 0.0.0.0 8.quietlythough.com
@@ -10066,6 +10075,7 @@
 0.0.0.0 9.html-load.cc
 0.0.0.0 9.ill-fatedodd.com
 0.0.0.0 9.loader.crosswordsolver.com
+0.0.0.0 9.loader.gutefrage.net
 0.0.0.0 9.loader.the-crossword-solver.com
 0.0.0.0 9.meanwhilelest.com
 0.0.0.0 9.quietlythough.com
@@ -19416,6 +19426,7 @@
 0.0.0.0 abidebrokestow.com
 0.0.0.0 abilitytoucan.com
 0.0.0.0 abilityworkout.com
+0.0.0.0 abimagecdn.com
 0.0.0.0 abjectattempt.com
 0.0.0.0 abjectexcessatheism.com
 0.0.0.0 abjectionfreedpaying.com
@@ -21419,7 +21430,6 @@
 0.0.0.0 ads-api.daum.net
 0.0.0.0 ads-api.playfun.vn
 0.0.0.0 ads-api.production.nebula-drupal.stuff.co.nz
-0.0.0.0 ads-api.stuff.co.nz
 0.0.0.0 ads-api.trafficad-biz.com
 0.0.0.0 ads-api.twitter.com
 0.0.0.0 ads-api.videy.co
@@ -26248,6 +26258,7 @@
 0.0.0.0 api.ext.webcontentassessor.com
 0.0.0.0 api.ezadsystem.com
 0.0.0.0 api.ezca.asia
+0.0.0.0 api.fanzz.tech
 0.0.0.0 api.fastly-otlp.eu01.nr-data.net
 0.0.0.0 api.fastly-tls12-bam-cell.nr-data.net
 0.0.0.0 api.feature.fm
@@ -31954,6 +31965,7 @@
 0.0.0.0 brilliantoverhaulunshaken.com
 0.0.0.0 brilliantpiece.com
 0.0.0.0 bringg.actonservice.com
+0.0.0.0 brinkhertzunjustly.com
 0.0.0.0 brinkmarko.com
 0.0.0.0 brioletredeyes.com
 0.0.0.0 brionyamanist.com
@@ -49858,6 +49870,7 @@
 0.0.0.0 eu-west.pub.tappx.com
 0.0.0.0 eu-win.srv.stackadapt.com
 0.0.0.0 eu.1push.io
+0.0.0.0 eu.abimagecdn.com
 0.0.0.0 eu.abpicsrc.com
 0.0.0.0 eu.admanmedia.com
 0.0.0.0 eu.adtelligent.com
@@ -57776,6 +57789,7 @@
 0.0.0.0 hereisthecity-d.openx.net
 0.0.0.0 herjmttufhptm.online
 0.0.0.0 herma01.webtrekk.net
+0.0.0.0 hermes-api.learnings.ai
 0.0.0.0 hermes.ad-seek.jp
 0.0.0.0 hermes.adopsboost.com
 0.0.0.0 hermestest01.webtrekk.net
@@ -68397,6 +68411,7 @@
 0.0.0.0 loader-adserv.snigelweb.com
 0.0.0.0 loader.bridged.media
 0.0.0.0 loader.crosswordsolver.com
+0.0.0.0 loader.gutefrage.net
 0.0.0.0 loader.mantis-intelligence.com
 0.0.0.0 loader.netzwelt.de
 0.0.0.0 loader.nyitvatartas24.hu
@@ -111520,6 +111535,7 @@
 0.0.0.0 res.qhupdate.com
 0.0.0.0 res.rbl.ms
 0.0.0.0 res.rtbscale.com
+0.0.0.0 res.xmoky.tech
 0.0.0.0 res1.applovin.com
 0.0.0.0 res1.hubcloud.com.cn
 0.0.0.0 res2.chavoads.com
@@ -121092,6 +121108,7 @@
 0.0.0.0 soargeiazhbti.site
 0.0.0.0 sobakenchmaphk.com
 0.0.0.0 sobbingvarypainting.com
+0.0.0.0 sober.hely.tech
 0.0.0.0 soberanvil.com
 0.0.0.0 sobsy2.inapps.appsflyersdk.com
 0.0.0.0 socadvnet.com
@@ -134594,6 +134611,7 @@
 0.0.0.0 us-wf.taboola.com
 0.0.0.0 us-windy-data.wf.cell.nr-data.net
 0.0.0.0 us-windy-data.wfm.cell.nr-data.net
+0.0.0.0 us.abimagecdn.com
 0.0.0.0 us.abpicsrc.com
 0.0.0.0 us.ad.lgsmartad.com
 0.0.0.0 us.admatic.de
