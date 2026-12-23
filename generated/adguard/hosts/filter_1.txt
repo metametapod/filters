@@ -27648,7 +27648,6 @@
 0.0.0.0 ashamed-diamond.com
 0.0.0.0 ashamed-employer.com
 0.0.0.0 ashasafety.actonservice.com
-0.0.0.0 ashburn.public.centinelanalytica.com
 0.0.0.0 ashbyhqbrsns.dataplane.rudderstack.com
 0.0.0.0 ashcdn.com
 0.0.0.0 ashcroft.actonservice.com
@@ -34387,7 +34386,6 @@
 0.0.0.0 cdn.deviceinf.com
 0.0.0.0 cdn.dfsdk.com
 0.0.0.0 cdn.diclotrans.com
-0.0.0.0 cdn.diginetica.net
 0.0.0.0 cdn.digitalcaramel.com
 0.0.0.0 cdn.digitalthrottle.com
 0.0.0.0 cdn.dimml.io
@@ -35424,7 +35422,6 @@
 0.0.0.0 centermarkplacements.actonservice.com
 0.0.0.0 centerpointenergy.demdex.net
 0.0.0.0 centerstate.evergage.com
-0.0.0.0 centinelanalytica.com
 0.0.0.0 central.actonservice.com
 0.0.0.0 central.ck-cdn.com
 0.0.0.0 central.iprom.net
@@ -37851,7 +37848,6 @@
 0.0.0.0 collector.abc.net.au
 0.0.0.0 collector.agentio.com
 0.0.0.0 collector.api.video
-0.0.0.0 collector.ashburn.public.centinelanalytica.com
 0.0.0.0 collector.automote.co.nz
 0.0.0.0 collector.betway.com
 0.0.0.0 collector.bonzai.co
@@ -37861,7 +37857,6 @@
 0.0.0.0 collector.cakeresume.com
 0.0.0.0 collector.cdp.cnn.com
 0.0.0.0 collector.cell.nr-data.net
-0.0.0.0 collector.centinelanalytica.com
 0.0.0.0 collector.cint.com
 0.0.0.0 collector.contentexchange.me
 0.0.0.0 collector.cz.nr-data.net
@@ -108417,7 +108412,6 @@
 0.0.0.0 public-webservice.geo.adpushup.com
 0.0.0.0 public.9gtb.com
 0.0.0.0 public.android10.logs.netflix.com
-0.0.0.0 public.centinelanalytica.com
 0.0.0.0 public.collector.cell.nr-data.net
 0.0.0.0 public.fastly-otlp.eu01.nr-data.net
 0.0.0.0 public.gameanalytics.com
@@ -108835,6 +108829,7 @@
 0.0.0.0 px.owneriq.net
 0.0.0.0 px.quantserve.com
 0.0.0.0 px.rtbscale.com
+0.0.0.0 px.srvcs.tumblr.com
 0.0.0.0 px.staticfiles.at
 0.0.0.0 px.steelhousemedia.com
 0.0.0.0 px.surveywall-api.survata.com
@@ -111056,7 +111051,6 @@
 0.0.0.0 referafriend.box.com
 0.0.0.0 referenceslayerlens.com
 0.0.0.0 referenceswarmerbread.com
-0.0.0.0 refericon.pl
 0.0.0.0 refernumb.com
 0.0.0.0 referral.game-insight.com
 0.0.0.0 referredrender.com
@@ -112674,6 +112668,7 @@
 0.0.0.0 rs.sinajs.cn
 0.0.0.0 rsaumsizjiugu.site
 0.0.0.0 rsbnhruphyuxn.site
+0.0.0.0 rsc-ads.vidaahub.com
 0.0.0.0 rsc.lepoint.fr
 0.0.0.0 rscyoaposqeay.space
 0.0.0.0 rsfeeygucnywb.online
@@ -122164,6 +122159,7 @@
 0.0.0.0 sqlawhdaksulk.site
 0.0.0.0 sqlcbvoesbeut.online
 0.0.0.0 sqlhbcmfvtsrz.space
+0.0.0.0 sqm.telemetry.microsoft.com
 0.0.0.0 sqmazf.workamajig.com
 0.0.0.0 sqmn4wncty.com
 0.0.0.0 sqmodq.moe.video
@@ -127822,6 +127818,7 @@
 0.0.0.0 teoaxzazksyuo.site
 0.0.0.0 tepid-gather.pro
 0.0.0.0 teplodara.link
+0.0.0.0 ter-jrnl-na.vidaahub.com
 0.0.0.0 ter7zk.cdn-settings.appsflyersdk.com
 0.0.0.0 ter7zk.inapps.appsflyersdk.com
 0.0.0.0 ter7zk.launches.appsflyersdk.com
@@ -130555,6 +130552,7 @@
 0.0.0.0 tracker-bg.contentexchange.me
 0.0.0.0 tracker-dot-dfty-optimeeze-leroymerlinfr.appspot.com
 0.0.0.0 tracker-dot-optimeeze.appspot.com
+0.0.0.0 tracker-ec-force.com
 0.0.0.0 tracker-eu.mtrtb.com
 0.0.0.0 tracker-int-01.webtrekk.net
 0.0.0.0 tracker-mw-zlivestream.zapps.vn
