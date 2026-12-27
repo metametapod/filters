@@ -60420,7 +60420,6 @@
 0.0.0.0 ihomip.cdn-settings.appsflyersdk.com
 0.0.0.0 ihorxx-cdn-settings.appsflyersdk.com
 0.0.0.0 ihpyig.hometogo.ch
-0.0.0.0 ihq-za.k8s.intenthq.com
 0.0.0.0 ihqrcecwdfjjw.online
 0.0.0.0 ihsbmqrwmehki.online
 0.0.0.0 ihsicrdmfeexu.space
@@ -62662,7 +62661,6 @@
 0.0.0.0 intent.ai
 0.0.0.0 intentanalysis.com
 0.0.0.0 intentemployee.com
-0.0.0.0 intenthq.com
 0.0.0.0 intentionalfahrenheit.com
 0.0.0.0 intentionproblems.com
 0.0.0.0 intentionproof.com
@@ -63962,8 +63960,6 @@
 0.0.0.0 jellycat-us.attn.tv
 0.0.0.0 jellyfinstream.com
 0.0.0.0 jelndb.truereligion.com
-0.0.0.0 jema-api.public.prod.ihq-za.k8s.intenthq.com
-0.0.0.0 jema-campaigns.public.prod.ihq-za.k8s.intenthq.com
 0.0.0.0 jeneirlidqrms.website
 0.0.0.0 jenkins.bam-cell.nr-data.net
 0.0.0.0 jenkins.bam-x.com
@@ -65269,7 +65265,6 @@
 0.0.0.0 k8s.fastly-otlp.eu01.nr-data.net
 0.0.0.0 k8s.ichnaea.netflix.com
 0.0.0.0 k8s.insights-collector.newrelic.com
-0.0.0.0 k8s.intenthq.com
 0.0.0.0 k8s.logs.netflix.com
 0.0.0.0 k8s1-am-ext-haproxy.lb.indexww.com
 0.0.0.0 k8s1-am-ext.lb.indexww.com
@@ -106352,7 +106347,6 @@
 0.0.0.0 pnqptxkdxkhff.site
 0.0.0.0 pnrules.netcoresmartech.com
 0.0.0.0 pns.networld.hk
-0.0.0.0 pns.public.prod.ihq-za.k8s.intenthq.com
 0.0.0.0 pnsqsv.com
 0.0.0.0 pntra.com
 0.0.0.0 pntrs.com
@@ -107346,7 +107340,6 @@
 0.0.0.0 prod.fyber.com
 0.0.0.0 prod.gbads.net
 0.0.0.0 prod.html5-ads.vk-apps.com
-0.0.0.0 prod.ihq-za.k8s.intenthq.com
 0.0.0.0 prod.interactive.advertising.amazon.dev
 0.0.0.0 prod.justpremium.com
 0.0.0.0 prod.k8s.amobee.com
@@ -108357,7 +108350,6 @@
 0.0.0.0 public.fastly-otlp.eu01.nr-data.net
 0.0.0.0 public.gameanalytics.com
 0.0.0.0 public.iguazu.doordash.com
-0.0.0.0 public.prod.ihq-za.k8s.intenthq.com
 0.0.0.0 public.profitwell.com
 0.0.0.0 public.servenobid.com
 0.0.0.0 public.service.getui.com
