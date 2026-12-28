@@ -1,6 +1,6 @@
 ! Title: EasyList/uBO Cookie Notices (optimized for Firefox) [beta]
 ! Expires: 1 day (update frequency)
-! Last modified: 2026-12-27T03:52:15Z
+! Last modified: 2026-12-28T04:17:38Z
 ! License: https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/LICENSE
 ! Description: |
 !   EasyList and uBlock Origin cookie notice filters, excluding sites that have
@@ -9,7 +9,7 @@
 !   NOTE: still in development, may cause breakage.
 [Adblock Plus 2.0]
 ! Title: EasyList – Cookie Notices
-! Last modified: Sat, 26 Dec 2026 10:37:49 +0000
+! Last modified: Sun, 27 Dec 2026 13:59:41 +0000
 ! Expires: 7 days (update frequency)
 ! *** easylist:template_header.txt ***
 !
@@ -17413,6 +17413,7 @@ atlantic.money###opt-in
 accenture.com###optanon-minimize-wrapper
 harvester.co.uk###optin-optout
 etat.public.lu,gouvernement.lu,merics.org,service-public.gouv.fr###orejime
+opensurgery.com###os-cookies
 baltimoresun.com,chicagotribune.com,nydailynews.com###osanoCustomDialogDiv
 omegatheme.com###ot-cookie__banner
 b1tv.ro,harveynorman.ie###ot-sdk-btn
@@ -29008,7 +29009,7 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||wnioski.mpips.gov.pl/ewnioski/js/common/privacyPolicy.js$script,~third-party
 @@||zensus2022.de/SiteGlobals/Modules/CookieBanner/*/CookieBanner.json?$~third-party,xmlhttprequest
 ! Title: uBlock filters – Cookie Notices
-! Last modified: Tue, 22 Dec 2026 04:31:07 +0000
+! Last modified: Sun, 27 Dec 2026 23:10:40 +0000
 ! Expires: 7 days
 ! Description: Filters optimized for uBlock Origin, to be used with EasyList's and/or Adguard's "Cookie Notices" list(s)
 ! License: https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE
@@ -34316,7 +34317,7 @@ infshop.fi##+js(trusted-click-element, .prelim-manage-cookies-button.btn-default
 infshop.fi##.basicLightbox:has(.gdpr-consent-preliminary)
 
 ! https://github.com/AdguardTeam/AdguardFilters/issues/215554
-avinor.no##+js(trusted-click-element, .cookie-banner--open button[data-variant="primary"] + [data-variant="primary"], , 1000)
+avinor.no##+js(trusted-click-element, .cookie-banner button[value="reject-all"], , 1000)
 
 ! reject
 indiapost.gov.in##+js(trusted-set-cookie, cookieConsent, '{"session":false,"persistent":false,"preference":false}')
