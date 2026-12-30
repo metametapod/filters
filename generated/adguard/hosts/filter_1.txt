@@ -25545,6 +25545,7 @@
 0.0.0.0 analytics2-3-meride-tv.akamaized.net
 0.0.0.0 analytics2-meride-tv.akamaized.net
 0.0.0.0 analytics2.m2.ai
+0.0.0.0 analytics2.truyen-hentai.com
 0.0.0.0 analytics2.wpmudev.com
 0.0.0.0 analytics2.yollamedia.com
 0.0.0.0 analytics3.wpmudev.com
@@ -28338,6 +28339,7 @@
 0.0.0.0 auth.cityads.com
 0.0.0.0 auth.modulepush.com
 0.0.0.0 auth.signifyd.com
+0.0.0.0 auth.ssp.taxssp.com
 0.0.0.0 auth.trafficstars.com
 0.0.0.0 auth.visiblemeasures.com
 0.0.0.0 auth.yonhelioliskor.com
@@ -34829,6 +34831,7 @@
 0.0.0.0 cdn.rmtag.com
 0.0.0.0 cdn.routy.app
 0.0.0.0 cdn.rtb-stack.com
+0.0.0.0 cdn.rtbai.com
 0.0.0.0 cdn.rtbix.com
 0.0.0.0 cdn.rtrhit.com
 0.0.0.0 cdn.rudderlabs.com
@@ -39232,6 +39235,9 @@
 0.0.0.0 config.seedtag.com
 0.0.0.0 config.sensic.net
 0.0.0.0 config.site-config.com
+0.0.0.0 config.ssp.taxsdk.com
+0.0.0.0 config.ssp.taxsdkgo.com
+0.0.0.0 config.ssp.taxssp.com
 0.0.0.0 config.stackup-ai.com
 0.0.0.0 config.toto.zipoapps.com
 0.0.0.0 config.trackingplan.com
@@ -42717,6 +42723,7 @@
 0.0.0.0 daezmvsczkyjc.space
 0.0.0.0 daf01.webtrekk.net
 0.0.0.0 dafabet.advertserve.com
+0.0.0.0 daffytrainel.com
 0.0.0.0 dafvng.sunrefre.jp
 0.0.0.0 dagcoin.org
 0.0.0.0 dagd0kz7sipfl.cloudfront.net
@@ -50194,6 +50201,7 @@
 0.0.0.0 event-collector.prd.data.s.joyn.de
 0.0.0.0 event-dc2.yektanet.com
 0.0.0.0 event-eu.ads.aps.amazon-adsystem.com
+0.0.0.0 event-eu.ssp.taxssp.com
 0.0.0.0 event-fe.ads.aps.amazon-adsystem.com
 0.0.0.0 event-gateway.data.karrotmarket.com
 0.0.0.0 event-ingestion.yazio-analytics.com
@@ -50207,6 +50215,7 @@
 0.0.0.0 event-router.chime.com
 0.0.0.0 event-router.olympics.com
 0.0.0.0 event-service.letslinc.com
+0.0.0.0 event-sg.ssp.taxssp.com
 0.0.0.0 event-store.sitebehaviour.com
 0.0.0.0 event-stream.spot.im
 0.0.0.0 event-tracker.inditex.com
@@ -50276,6 +50285,7 @@
 0.0.0.0 event.seatradecruiseevents.com
 0.0.0.0 event.seatradecruiseglobal.com
 0.0.0.0 event.secureanalytic.com
+0.0.0.0 event.ssp.taxssp.com
 0.0.0.0 event.syftdata.com
 0.0.0.0 event.syndigo.cloud
 0.0.0.0 event.tagon.co
@@ -77237,6 +77247,9 @@
 0.0.0.0 noti-asia.adsmoloco.com
 0.0.0.0 noti-eu.adsmoloco.com
 0.0.0.0 noti-us.adsmoloco.com
+0.0.0.0 notice-eu.ssp.taxssp.com
+0.0.0.0 notice-sg.ssp.taxssp.com
+0.0.0.0 notice-us.ssp.taxssp.com
 0.0.0.0 noticeclockdroop.com
 0.0.0.0 notifhub.com
 0.0.0.0 notification.tubecup.net
@@ -115985,6 +115998,7 @@
 0.0.0.0 sdk.pushdi.com
 0.0.0.0 sdk.s.360.cn
 0.0.0.0 sdk.sharethrough.com
+0.0.0.0 sdk.ssp.taxssp.com
 0.0.0.0 sdk.stackup-ai.com
 0.0.0.0 sdk.starbolt.io
 0.0.0.0 sdk.tapsell.ir
@@ -116005,6 +116019,7 @@
 0.0.0.0 sdkconfig.ad.xiaomi.com
 0.0.0.0 sdkconfig.pulse.m10s.io
 0.0.0.0 sdkconfig.pulse.schibsted.io
+0.0.0.0 sdkeu.ssp.taxssp.com
 0.0.0.0 sdkeventfnt-asia.dsp-api.moloco.com
 0.0.0.0 sdkeventfnt-eu.dsp-api.moloco.com
 0.0.0.0 sdkeventfnt-us.dsp-api.moloco.com
@@ -116021,10 +116036,12 @@
 0.0.0.0 sdkquic.e.qq.com
 0.0.0.0 sdkreport.e.qq.com
 0.0.0.0 sdks.automizely-analytics.com
+0.0.0.0 sdksg.ssp.taxssp.com
 0.0.0.0 sdktm.w.inmobi.cn
 0.0.0.0 sdktm.w.inmobi.com
 0.0.0.0 sdktmp.hubcloud.com.cn
 0.0.0.0 sdkupgrade.insight.ucweb.com
+0.0.0.0 sdkus.ssp.taxssp.com
 0.0.0.0 sdkv2.imaginationunwired.com
 0.0.0.0 sdkwhd4nja.kameleoon.io
 0.0.0.0 sdlmaf.bestsecret.at
@@ -122171,6 +122188,7 @@
 0.0.0.0 srv.aso1.net
 0.0.0.0 srv.at.ebayrtm.com
 0.0.0.0 srv.bebi.com
+0.0.0.0 srv.bidgx.com
 0.0.0.0 srv.buysellads.com
 0.0.0.0 srv.carbonads.net
 0.0.0.0 srv.clickdaly.com
@@ -122672,8 +122690,16 @@
 0.0.0.0 ssp-bidder.i-mobile.co.jp
 0.0.0.0 ssp-cdn.gammaplatform.com
 0.0.0.0 ssp-csync.smartadserver.com
+0.0.0.0 ssp-eventlb-do-eu3.ssp.taxssp.com
+0.0.0.0 ssp-eventlb-do-us3.ssp.taxssp.com
+0.0.0.0 ssp-eventlb-linode-sg.ssp.taxssp.com
 0.0.0.0 ssp-events.chartboost.com
 0.0.0.0 ssp-jenkins-master.dev.ad-generation.jp
+0.0.0.0 ssp-lb-do-eu3.taxssp.com
+0.0.0.0 ssp-lb-do-us3.taxssp.com
+0.0.0.0 ssp-lb-linode-sg.taxssp.com
+0.0.0.0 ssp-notice-do-us3.taxssp.com
+0.0.0.0 ssp-notice-linode-sg2.taxssp.com
 0.0.0.0 ssp-pix.adstk.io
 0.0.0.0 ssp-rambler.ad-tech.ru
 0.0.0.0 ssp-rtb-ap.sape.ru
@@ -122731,6 +122757,9 @@
 0.0.0.0 ssp.seznam.cz
 0.0.0.0 ssp.surfy.space
 0.0.0.0 ssp.tappx.com
+0.0.0.0 ssp.taxsdk.com
+0.0.0.0 ssp.taxsdkgo.com
+0.0.0.0 ssp.taxssp.com
 0.0.0.0 ssp.tenmax.io
 0.0.0.0 ssp.theadx.com
 0.0.0.0 ssp.thrads.ai
@@ -122746,12 +122775,17 @@
 0.0.0.0 sspadstrk.adpopcorn.com
 0.0.0.0 sspapi.admicro.vn
 0.0.0.0 sspback.eskimi.com
+0.0.0.0 sspexc-america.taxssp.com
+0.0.0.0 sspexc-asia.taxssp.com
+0.0.0.0 sspexc.taxssp.com
 0.0.0.0 sspi.adpopcorn.com
 0.0.0.0 sspi.theadx.com
 0.0.0.0 sspjs.eskimi.com
 0.0.0.0 sspkbf.ragtag.jp
 0.0.0.0 sspmiaoshuo.cn-hangzhou.log.aliyuncs.com
 0.0.0.0 sspnm.emol.com
+0.0.0.0 ssptrack-america.taxssp.com
+0.0.0.0 ssptrack-asia.taxssp.com
 0.0.0.0 ssptracker-ams.pubmatic.com
 0.0.0.0 ssptracker-fr2.pubmatic.com
 0.0.0.0 ssptracker-nje1.pubmatic.com
@@ -127149,6 +127183,7 @@
 0.0.0.0 taxisubsea.com
 0.0.0.0 taxitesgyal.top
 0.0.0.0 taxslayerllc.demdex.net
+0.0.0.0 taxssp.com
 0.0.0.0 taxy09-launches.appsflyersdk.com
 0.0.0.0 tay7pz.cdn-settings.appsflyersdk.com
 0.0.0.0 tay7pz.conversions.appsflyersdk.com
@@ -130082,6 +130117,7 @@
 0.0.0.0 track.berliner-kurier.de
 0.0.0.0 track.bestbuy.ca
 0.0.0.0 track.beyondmenu.com
+0.0.0.0 track.bidgx.com
 0.0.0.0 track.bizjournals.com
 0.0.0.0 track.bomiv.com
 0.0.0.0 track.boostclic.com
