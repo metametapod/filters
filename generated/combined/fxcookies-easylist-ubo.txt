@@ -1,6 +1,6 @@
 ! Title: EasyList/uBO Cookie Notices (optimized for Firefox) [beta]
 ! Expires: 1 day (update frequency)
-! Last modified: 2026-12-31T04:42:18Z
+! Last modified: 2027-01-01T04:57:57Z
 ! License: https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/LICENSE
 ! Description: |
 !   EasyList and uBlock Origin cookie notice filters, excluding sites that have
@@ -9,7 +9,7 @@
 !   NOTE: still in development, may cause breakage.
 [Adblock Plus 2.0]
 ! Title: EasyList – Cookie Notices
-! Last modified: Thu, 31 Dec 2026 00:03:06 +0000
+! Last modified: Thu, 31 Dec 2026 07:24:38 +0000
 ! Expires: 7 days (update frequency)
 ! *** easylist:template_header.txt ***
 !
@@ -16859,7 +16859,7 @@ jobisjob.co.uk###adevinta_consents_cookies_universal_widget
 vapostore.com###adns_cookies_container
 javlibrary.com###adultwarningmask
 aecom.com###aecomCookieNotificationBar
-playvids.com###ag-cookiebar
+playvids.com,pornoeggs.com###ag-cookiebar
 aprtoapy.com###agppp
 spbtv.online###agreeC
 basecamelectronics.com###agreement-alert
